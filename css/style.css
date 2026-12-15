@@ -420,6 +420,14 @@ h2 {
     height: 6.95rem;
 }
 
+@media (min-width: 60rem) {
+    #floor-lamp-by-a-paper-stack {
+        bottom: min(2.5rem, 5vh);
+        width: calc(min(11.5rem, 24vh) * 90 / 136);
+        height: min(11.5rem, 24vh);
+    }
+}
+
 @media (min-width: 94rem) {
     #floor-lamp-by-a-paper-stack {
         left: min(calc(3.5rem - var(--page-side-space)), -9.75rem);
