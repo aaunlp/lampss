@@ -16,9 +16,10 @@
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/lamp-intro-animation.css">
     <script src="js/lamp-string-rope.js" defer></script>
+    <script src="js/header-shrinks-while-scrolling.js" defer></script>
 </head>
 <body>
-    <main>
+    <header id="workshop-header">
         <h1>
             <span id="lamp-traveller">
                 <svg id="workshop-lamp" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 132 142" width="132" height="142" aria-hidden="true">
@@ -60,7 +61,26 @@
             </span>
             <span id="workshop-name">LAMPSS</span>
         </h1>
-        <p id="workshop-full-name">Linguistic Approaches to Language Model Privacy, Safety, and Security</p>
+        <section id="opening-details">
+            <p id="workshop-full-name"><b>L</b>inguistic <b>A</b>pproaches to Language <b>M</b>odel <b>P</b>rivacy, <b>S</b>afety, and <b>S</b>ecurity</p>
+            <p id="workshop-introduction">Welcome to <strong>LAMPSS</strong>, a workshop at <strong>NoDaLiDa 2027</strong>, the Nordic Conference on Computational Linguistics. Taking place on <strong>25 May 2027</strong>, the workshop explores the intersection of <strong>linguistics</strong> and <strong>cybersecurity</strong>. It sheds light on how linguistic insights, ranging from typology to pragmatics, can help us understand and improve the <strong>privacy, safety and security</strong> of language models, particularly for Nordic, Baltic and low-resource languages.</p>
+            <a id="scroll-hint" href="#workshop-content" aria-label="Scroll down for more about the workshop"></a>
+        </section>
+    </header>
+    <main id="workshop-content">
+        <section>
+            <h2>Placeholder heading one</h2>
+            <p>Placeholder text. This paragraph only exists to show how the light part of the page looks and scrolls. It will be replaced by the real workshop information.</p>
+            <p>Placeholder text. A second paragraph, so the spacing between paragraphs and the line length can be judged.</p>
+        </section>
+        <section>
+            <h2>Placeholder heading two</h2>
+            <p>Placeholder text. Another section, so the spacing between sections and the page length while scrolling can be judged.</p>
+        </section>
+        <section>
+            <h2>Placeholder heading three</h2>
+            <p>Placeholder text. A last section with a <a href="#workshop-header">placeholder link</a>, to show the link colour.</p>
+        </section>
     </main>
 </body>
 </html>

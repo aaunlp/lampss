@@ -39,17 +39,16 @@
     }
 
     #workshop-name {
-        -webkit-mask-image: linear-gradient(90deg, #000 0 33%, transparent 50%);
-        mask-image: linear-gradient(90deg, #000 0 33%, transparent 50%);
-        -webkit-mask-size: 300% 100%;
-        mask-size: 300% 100%;
-        -webkit-mask-repeat: no-repeat;
-        mask-repeat: no-repeat;
-        animation: workshop-name-is-swept-by-the-light 14.13s both;
+        animation: workshop-name-shows-when-the-light-falls-on-it 14.13s both;
     }
 
     #workshop-full-name {
         animation: full-name-fades-in 14.13s both;
+    }
+
+    #workshop-introduction,
+    #scroll-hint {
+        animation: introduction-and-scroll-hint-fade-in 0.8s ease-out 15.63s both;
     }
 
     #lamp-traveller,
@@ -622,11 +621,16 @@
     100.00% { transform: scaleY(1.00); }
 }
 
-@keyframes workshop-name-is-swept-by-the-light {
-    0.00% { -webkit-mask-position: 100% 0; mask-position: 100% 0; }
-    70.59% { -webkit-mask-position: 100% 0; mask-position: 100% 0; animation-timing-function: ease-out; }
-    86.49% { -webkit-mask-position: 0% 0; mask-position: 0% 0; }
-    100.00% { -webkit-mask-position: 0% 0; mask-position: 0% 0; }
+@keyframes workshop-name-shows-when-the-light-falls-on-it {
+    0.00% { opacity: 0; }
+    70.11% { opacity: 0; animation-timing-function: ease-out; }
+    72.97% { opacity: 1; }
+    100.00% { opacity: 1; }
+}
+
+@keyframes introduction-and-scroll-hint-fade-in {
+    from { opacity: 0; }
+    to { opacity: 1; }
 }
 
 @keyframes full-name-fades-in {

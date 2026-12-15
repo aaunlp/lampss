@@ -86,6 +86,16 @@ function carryRopeAlongWithLamp(rope, attachPoint, segmentLength, sharedMotion) 
     }
 }
 
+function resizeRopeWithLamp(rope, sizeRatio) {
+    const attachPoint = rope[0];
+    for (const point of rope.slice(1)) {
+        point.x = attachPoint.x + (point.x - attachPoint.x) * sizeRatio;
+        point.y = attachPoint.y + (point.y - attachPoint.y) * sizeRatio;
+        point.previousX = attachPoint.x + (point.previousX - attachPoint.x) * sizeRatio;
+        point.previousY = attachPoint.y + (point.previousY - attachPoint.y) * sizeRatio;
+    }
+}
+
 function describeRopeAsPath(rope, screenToLamp) {
     const points = rope.map((point) => new DOMPoint(point.x, point.y).matrixTransform(screenToLamp));
     let path = `M${points[0].x.toFixed(1)},${points[0].y.toFixed(1)}`;
@@ -104,7 +114,8 @@ function animateLampStringAsRope() {
      *
      * The rope hangs from the rim of the shade and follows the intro animation, which is
      * written in CSS. While the lamp stands on the bead the end of the rope is pinned under
-     * the base; when the string snaps free the bead is flung upwards. Does nothing when the
+     * the base; when the string snaps free the bead is flung upwards. The rope is resized when the lamp changes size, as it does
+     * when the header shrinks. Does nothing when the
      * intro animation is not running, such as for visitors who asked for reduced motion.
      */
     const lamp = document.getElementById("workshop-lamp");
@@ -121,10 +132,10 @@ function animateLampStringAsRope() {
     const pinnedFrom = readMillisecondsFromStyle(lamp, "--string-is-pinned-from");
     const releasedAt = readMillisecondsFromStyle(lamp, "--string-is-released-at");
     const swingsFreelyFrom = readMillisecondsFromStyle(lamp, "--string-swings-freely-from");
-    const lampHeight = parseFloat(getComputedStyle(lamp).height);
+    let lampHeight = parseFloat(getComputedStyle(lamp).height);
     const segmentCount = 10;
-    const segmentLength = (50 * lampHeight / 142) / segmentCount;
-    const gravity = 22 * lampHeight;
+    let segmentLength = (50 * lampHeight / 142) / segmentCount;
+    let gravity = 22 * lampHeight;
     const stepSeconds = 1 / 120;
 
     const rope = createRopeHangingFrom(findPointOnScreen(shade, 131, 104), segmentLength, segmentCount);
@@ -149,7 +160,19 @@ function animateLampStringAsRope() {
         }
     }
 
+    function followLampSize() {
+        const currentLampHeight = parseFloat(getComputedStyle(lamp).height);
+        if (currentLampHeight === lampHeight) {
+            return;
+        }
+        resizeRopeWithLamp(rope, currentLampHeight / lampHeight);
+        lampHeight = currentLampHeight;
+        segmentLength = (50 * lampHeight / 142) / segmentCount;
+        gravity = 22 * lampHeight;
+    }
+
     function drawNextFrame(frameTime) {
+        followLampSize();
         const introTime = introAnimation.currentTime;
         unsimulatedSeconds += Math.min((frameTime - previousFrameTime) / 1000, 0.05);
         previousFrameTime = frameTime;
