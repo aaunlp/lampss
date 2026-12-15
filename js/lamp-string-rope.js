@@ -96,6 +96,11 @@ function resizeRopeWithLamp(rope, sizeRatio) {
     }
 }
 
+function ropeIsStillMoving(rope, lampHeight) {
+    const smallestNoticeableMove = lampHeight * 0.0001;
+    return rope.some((point) => Math.hypot(point.x - point.previousX, point.y - point.previousY) > smallestNoticeableMove);
+}
+
 function describeRopeAsPath(rope, screenToLamp) {
     const points = rope.map((point) => new DOMPoint(point.x, point.y).matrixTransform(screenToLamp));
     let path = `M${points[0].x.toFixed(1)},${points[0].y.toFixed(1)}`;
@@ -117,6 +122,7 @@ function animateLampStringAsRope() {
      * the base; when the string snaps free the bead is flung upwards. The rope is resized when the lamp changes size, as it does
      * when the header shrinks. Does nothing when the
      * intro animation is not running, such as for visitors who asked for reduced motion.
+     * Stops once the intro is over and the rope has hung still for half a second.
      */
     const lamp = document.getElementById("workshop-lamp");
     const drawing = document.getElementById("lamp-drawing");
@@ -142,7 +148,7 @@ function animateLampStringAsRope() {
     let previousFrameTime = performance.now();
     let unsimulatedSeconds = 0;
     let beadWasFlung = false;
-    let introFinishedAt = null;
+    let stepsRopeHasHungStill = 0;
 
     function simulateOneStep(introTime) {
         const attachPoint = findPointOnScreen(shade, 131, 104);
@@ -158,6 +164,7 @@ function animateLampStringAsRope() {
             flingRopeUpwards(rope, lampHeight, stepSeconds);
             beadWasFlung = true;
         }
+        stepsRopeHasHungStill = ropeIsStillMoving(rope, lampHeight) ? 0 : stepsRopeHasHungStill + 1;
     }
 
     function followLampSize() {
@@ -184,10 +191,7 @@ function animateLampStringAsRope() {
         cord.setAttribute("d", ropeDrawing.path);
         beadCircle.setAttribute("cx", ropeDrawing.beadPoint.x.toFixed(1));
         beadCircle.setAttribute("cy", ropeDrawing.beadPoint.y.toFixed(1));
-        if (introAnimation.playState === "finished" && introFinishedAt === null) {
-            introFinishedAt = frameTime;
-        }
-        const ropeHasSettled = introFinishedAt !== null && frameTime - introFinishedAt > 4000;
+        const ropeHasSettled = introAnimation.playState === "finished" && stepsRopeHasHungStill * stepSeconds >= 0.5;
         if (!ropeHasSettled) {
             requestAnimationFrame(drawNextFrame);
         }
