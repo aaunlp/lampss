@@ -64,8 +64,8 @@
 }
 
 @keyframes lamp-hops-in-from-off-screen {
-    0.00% { translate: max(14.29em, 100vw) 0; }
-    1.59% { translate: max(14.29em, 100vw) 0; animation-timing-function: cubic-bezier(0.3, 0.15, 0.6, 0.9); }
+    0.00% { translate: max(14.29em, calc(100vw - var(--opening-side-space) + 0.5em)) 0; }
+    1.59% { translate: max(14.29em, calc(100vw - var(--opening-side-space) + 0.5em)) 0; animation-timing-function: cubic-bezier(0.3, 0.15, 0.6, 0.9); }
     5.01% { translate: 11.91em 0; }
     6.60% { translate: 11.91em 0; animation-timing-function: cubic-bezier(0.3, 0.15, 0.6, 0.9); }
     10.33% { translate: 9.60em 0; }
