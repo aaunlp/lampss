@@ -179,55 +179,10 @@ h1 {
     to { translate: 0 0.35rem; }
 }
 
-#section-rail {
-    position: fixed;
-    z-index: 1;
-    top: calc(var(--header-bar-height) + (100vh - var(--header-bar-height)) / 2);
-    top: calc(var(--header-bar-height) + (100svh - var(--header-bar-height)) / 2);
-    right: 1.75rem;
-    display: flex;
-    flex-direction: column;
-    align-items: flex-end;
-    gap: 1.3rem;
-    translate: 0 -50%;
-    opacity: max(0, var(--header-shrinks) * 4 - 3);
-    visibility: hidden;
-}
-
-.header-is-a-bar #section-rail {
-    visibility: visible;
-}
-
-#section-rail a {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 0.35rem;
-    width: 6.5rem;
-    font-size: 0.8rem;
-    letter-spacing: 0.03em;
-    color: #4a6350;
-    text-decoration: none;
-    opacity: 0;
-    visibility: hidden;
-}
-
-#section-rail a.has-appeared {
-    opacity: 1;
-    visibility: visible;
-}
-
-#section-rail a.has-appeared.is-being-read {
-    opacity: 0.4;
-}
-
-.section-lamp {
-    width: 4.25rem;
-    height: 4.25rem;
-    border: 1px solid #cfc4b0;
-    border-radius: 50%;
-    color: #4a6350;
-    background: #e4d9c5;
+#lamp-drawings {
+    position: absolute;
+    width: 0;
+    height: 0;
 }
 
 .section-lamp-frame {
@@ -258,26 +213,6 @@ h1 {
     opacity: 0.55;
 }
 
-@media (max-width: 40rem) {
-    #section-rail {
-        right: 0;
-        gap: 0.6rem;
-    }
-
-    #section-rail a {
-        width: 0.45rem;
-        height: 1.6rem;
-        border-radius: 0.4rem 0 0 0.4rem;
-        overflow: hidden;
-        font-size: 0;
-        background: #4a6350;
-    }
-
-    .section-lamp {
-        display: none;
-    }
-}
-
 html.header-follows-scrolling {
     scroll-snap-type: y mandatory;
 }
@@ -291,18 +226,10 @@ html.header-follows-scrolling {
 }
 
 main {
-    --content-right-space: var(--page-side-space);
     padding: 0 var(--page-side-space);
     font-size: clamp(1rem, 2.3vh, 1.25rem);
     font-weight: 300;
     line-height: 1.65;
-}
-
-@media (min-width: 40.01rem) {
-    main {
-        --content-right-space: max(var(--page-side-space), 10.5rem);
-        padding-right: var(--content-right-space);
-    }
 }
 
 @media (max-width: 40rem) {
@@ -433,6 +360,17 @@ dd {
     background: #8fa68e;
 }
 
+#call-for-papers dl {
+    row-gap: 0.3rem;
+}
+
+#call-for-papers h3 {
+    margin: clamp(1.2rem, 4.5vh, 2.75rem) 0 0.4rem;
+    font-size: 1.15em;
+    font-weight: 400;
+    color: #4a6350;
+}
+
 #organising-committee h3 {
     margin: 0.6rem 0 0;
     font-size: 1.1em;
@@ -482,15 +420,17 @@ h2 {
 }
 
 #floor-lamp-by-a-paper-stack {
-    left: 0;
+    left: auto;
+    right: 0;
     bottom: 0.6rem;
-    width: 3.46rem;
-    height: 5.23rem;
+    width: 4.6rem;
+    height: 6.95rem;
 }
 
 @media (min-width: 94rem) {
     #floor-lamp-by-a-paper-stack {
         left: min(calc(3.5rem - var(--page-side-space)), -9.75rem);
+        right: auto;
         bottom: 3rem;
         width: 9.5rem;
         height: 14.36rem;
@@ -500,19 +440,6 @@ h2 {
 #lamp-on-a-desk {
     width: calc(min(12.5rem, 24vh) * 146 / 115);
     height: min(12.5rem, 24vh);
-}
-
-#road-past-the-lantern {
-    max-width: none;
-    width: calc(100% + var(--page-side-space) + var(--content-right-space));
-    height: min(11rem, 21vh);
-}
-
-#lantern-beside-the-road {
-    left: 62%;
-    bottom: calc(min(11rem, 21vh) * 0.68 - 2.4rem);
-    width: calc(min(8rem, 15vh) * 22 / 47);
-    height: min(8rem, 15vh);
 }
 
 .scene-furniture {
@@ -529,21 +456,6 @@ h2 {
     stroke-width: 0.8;
 }
 
-.scene-road-surface {
-    fill: none;
-    stroke: #cfc4b0;
-    stroke-width: 2.2rem;
-    vector-effect: non-scaling-stroke;
-}
-
-.scene-road-marking {
-    fill: none;
-    stroke: #efe6d6;
-    stroke-width: 3px;
-    stroke-dasharray: 22 18;
-    vector-effect: non-scaling-stroke;
-}
-
 #lamps-over-the-committee {
     position: absolute;
     top: 0;
@@ -554,19 +466,15 @@ h2 {
 }
 
 @media (max-width: 40rem) {
+    #floor-lamp-by-a-paper-stack {
+        bottom: 0.3rem;
+        width: 2.9rem;
+        height: 4.38rem;
+    }
+
     #lamp-on-a-desk {
         width: 7rem;
         height: 5.5rem;
-    }
-
-    #road-past-the-lantern {
-        height: 8rem;
-    }
-
-    #lantern-beside-the-road {
-        bottom: 3.6rem;
-        width: 2.34rem;
-        height: 5rem;
     }
 
     #lamps-over-the-committee {
