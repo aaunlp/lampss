@@ -6,80 +6,310 @@
     <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
     <meta name="referrer" content="strict-origin-when-cross-origin">
     <title>LAMPSS</title>
-    <meta name="description" content="LAMPSS is a workshop held at NoDaLiDa, the Nordic Conference on Computational Linguistics. Details will be announced here.">
+    <meta name="description" content="LAMPSS is a full-day workshop on linguistic approaches to language model privacy, safety and security, held at NoDaLiDa 2027 on 25 May 2027.">
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://aaunlp.github.io/lampss/">
     <meta property="og:type" content="website">
     <meta property="og:title" content="LAMPSS">
-    <meta property="og:description" content="LAMPSS is a workshop held at NoDaLiDa, the Nordic Conference on Computational Linguistics.">
+    <meta property="og:description" content="A full-day workshop on linguistic approaches to language model privacy, safety and security, held at NoDaLiDa 2027 on 25 May 2027.">
     <meta property="og:url" content="https://aaunlp.github.io/lampss/">
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/lamp-intro-animation.css">
     <script src="js/lamp-string-rope.js" defer></script>
     <script src="js/header-shrinks-while-scrolling.js" defer></script>
+    <script src="js/section-rail-items-appear.js" defer></script>
+    <script src="js/links-scroll-gently.js" defer></script>
 </head>
 <body>
     <header id="workshop-header">
         <h1>
-            <span id="lamp-traveller">
-                <svg id="workshop-lamp" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 132 142" width="132" height="142" aria-hidden="true">
-                    <defs>
-                        <radialGradient id="light-pool-fade">
-                            <stop offset="0" stop-color="#F1DFA8" stop-opacity="0.55"/>
-                            <stop offset="1" stop-color="#F1DFA8" stop-opacity="0"/>
-                        </radialGradient>
-                        <linearGradient id="light-cone-fade" x1="0" y1="0" x2="0" y2="1">
-                            <stop offset="0" stop-color="#F1DFA8" stop-opacity="0.4"/>
-                            <stop offset="1" stop-color="#F1DFA8" stop-opacity="0"/>
-                        </linearGradient>
-                    </defs>
-                    <g id="lamp-drawing" transform="translate(-34 -44)">
-                        <g transform="translate(100 180)">
-                            <ellipse id="lamp-light-pool" cx="0" cy="0" rx="95" ry="13" fill="url(#light-pool-fade)"/>
-                        </g>
-                        <ellipse cx="100" cy="174" rx="34" ry="9" fill="#D6CAB5"/>
-                        <ellipse cx="100" cy="170" rx="34" ry="8" fill="#EFE6D6"/>
-                        <path d="M92,88 L108,88 L114,170 L86,170 Z" fill="#EFE6D6"/>
-                        <path d="M103,88 L108,88 L114,170 L104,170 Z" fill="#D6CAB5"/>
-                        <path id="lamp-string-cord" d="M131,104 L131,150" fill="none" stroke="#5F7A61" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                        <circle id="lamp-string-bead" cx="131" cy="154" r="4.5" fill="#D4A24C"/>
-                        <g transform="translate(100 90)">
-                            <g id="lamp-shade">
-                                <g id="lamp-shade-drawing" transform="translate(-100 -90)">
-                                    <g transform="translate(100 113)">
-                                        <path id="lamp-light-cone" d="M-50,0 L50,0 L90,75 L-90,75 Z" fill="url(#light-cone-fade)"/>
+            <a id="return-to-opening" href="#" aria-label="LAMPSS, back to the top">
+                <span id="lamp-traveller">
+                    <svg id="workshop-lamp" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 132 142" width="132" height="142" aria-hidden="true">
+                        <defs>
+                            <radialGradient id="light-pool-fade">
+                                <stop offset="0" stop-color="#F1DFA8" stop-opacity="0.55"/>
+                                <stop offset="1" stop-color="#F1DFA8" stop-opacity="0"/>
+                            </radialGradient>
+                            <linearGradient id="light-cone-fade" x1="0" y1="0" x2="0" y2="1">
+                                <stop offset="0" stop-color="#F1DFA8" stop-opacity="0.4"/>
+                                <stop offset="1" stop-color="#F1DFA8" stop-opacity="0"/>
+                            </linearGradient>
+                        </defs>
+                        <g id="lamp-drawing" transform="translate(-34 -44)">
+                            <g transform="translate(100 180)">
+                                <ellipse id="lamp-light-pool" cx="0" cy="0" rx="95" ry="13" fill="url(#light-pool-fade)"/>
+                            </g>
+                            <ellipse cx="100" cy="174" rx="34" ry="9" fill="#D6CAB5"/>
+                            <ellipse cx="100" cy="170" rx="34" ry="8" fill="#EFE6D6"/>
+                            <path d="M92,88 L108,88 L114,170 L86,170 Z" fill="#EFE6D6"/>
+                            <path d="M103,88 L108,88 L114,170 L104,170 Z" fill="#D6CAB5"/>
+                            <path id="lamp-string-cord" d="M131,104 L131,150" fill="none" stroke="#5F7A61" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <circle id="lamp-string-bead" cx="131" cy="154" r="4.5" fill="#D4A24C"/>
+                            <g transform="translate(100 90)">
+                                <g id="lamp-shade">
+                                    <g id="lamp-shade-drawing" transform="translate(-100 -90)">
+                                        <g transform="translate(100 113)">
+                                            <path id="lamp-light-cone" d="M-50,0 L50,0 L90,75 L-90,75 Z" fill="url(#light-cone-fade)"/>
+                                        </g>
+                                        <path d="M40,110 A60,58 0 0 1 160,110 Q100,124 40,110 Z" fill="#8FA68E"/>
+                                        <path d="M118,55 A60,58 0 0 1 160,110 Q135,117 112,118 Q135,90 118,55 Z" fill="#6F8A6E"/>
+                                        <ellipse id="lamp-glow" cx="100" cy="112" rx="52" ry="5" fill="#F1DFA8"/>
+                                        <ellipse cx="72" cy="78" rx="7" ry="14" transform="rotate(30 72 78)" fill="#B4C6B3"/>
                                     </g>
-                                    <path d="M40,110 A60,58 0 0 1 160,110 Q100,124 40,110 Z" fill="#8FA68E"/>
-                                    <path d="M118,55 A60,58 0 0 1 160,110 Q135,117 112,118 Q135,90 118,55 Z" fill="#6F8A6E"/>
-                                    <ellipse id="lamp-glow" cx="100" cy="112" rx="52" ry="5" fill="#F1DFA8"/>
-                                    <ellipse cx="72" cy="78" rx="7" ry="14" transform="rotate(30 72 78)" fill="#B4C6B3"/>
                                 </g>
                             </g>
                         </g>
-                    </g>
-                </svg>
-            </span>
-            <span id="workshop-name">LAMPSS</span>
+                    </svg>
+                </span>
+                <span id="workshop-name">LAMPSS</span>
+            </a>
         </h1>
         <section id="opening-details">
             <p id="workshop-full-name"><b>L</b>inguistic <b>A</b>pproaches to Language <b>M</b>odel <b>P</b>rivacy, <b>S</b>afety, and <b>S</b>ecurity</p>
             <p id="workshop-introduction">Welcome to <strong>LAMPSS</strong>, a workshop at <strong>NoDaLiDa 2027</strong>, the Nordic Conference on Computational Linguistics. Taking place on <strong>25 May 2027</strong>, the workshop explores the intersection of <strong>linguistics</strong> and <strong>cybersecurity</strong>. It sheds light on how linguistic insights, ranging from typology to pragmatics, can help us understand and improve the <strong>privacy, safety and security</strong> of language models, particularly for Nordic, Baltic and low-resource languages.</p>
-            <a id="scroll-hint" href="#workshop-content" aria-label="Scroll down for more about the workshop"></a>
+            <a id="scroll-hint" class="continue-arrow" href="#about-the-workshop" aria-label="Continue to about the workshop"></a>
         </section>
     </header>
+    <nav id="section-rail" aria-label="Sections">
+        <a href="#about-the-workshop">
+            <svg class="section-lamp" xmlns="http://www.w3.org/2000/svg" viewBox="-6 -5 60 60" aria-hidden="true">
+                <g id="table-lamp-drawing">
+                    <ellipse class="section-lamp-frame" cx="24" cy="41" rx="11" ry="3"/>
+                    <path class="section-lamp-frame" d="M22.5,23 L25.5,23 L26.5,40 L21.5,40 Z"/>
+                    <path class="section-lamp-shade" d="M10,23 A14,14 0 0 1 38,23 Z"/>
+                    <ellipse class="section-lamp-rim" cx="24" cy="23" rx="14" ry="2.2"/>
+                    <path class="section-lamp-shine" d="M15,17 A10,10 0 0 1 21,11.5"/>
+                </g>
+            </svg>
+            <span>About</span>
+        </a>
+        <a href="#preliminary-programme">
+            <svg class="section-lamp" xmlns="http://www.w3.org/2000/svg" viewBox="-6 -5 60 60" aria-hidden="true">
+                <g id="desk-lamp-drawing">
+                    <ellipse class="section-lamp-frame" cx="14" cy="42" rx="10" ry="2.6"/>
+                    <path class="section-lamp-arm" d="M14,41 L10,26 L25,15"/>
+                    <circle class="section-lamp-frame" cx="10" cy="26" r="2.2"/>
+                    <path class="section-lamp-shade" d="M22,13.5 L27,9 L41,19 L32,28 Z"/>
+                    <path class="section-lamp-rim" d="M41,19 L32,28 L30.4,26.4 L39.4,17.4 Z"/>
+                    <path class="section-lamp-shine" d="M28,12.5 L35,17"/>
+                </g>
+            </svg>
+            <span>Programme</span>
+        </a>
+        <a href="#call-for-papers">
+            <svg class="section-lamp" xmlns="http://www.w3.org/2000/svg" viewBox="-6 -5 60 60" aria-hidden="true">
+                <g id="floor-lamp-drawing">
+                    <ellipse class="section-lamp-frame" cx="24" cy="43" rx="8" ry="2.2"/>
+                    <rect class="section-lamp-frame" x="23.2" y="15" width="1.6" height="28"/>
+                    <path class="section-lamp-shade" d="M15,16 L33,16 L28.5,3 L19.5,3 Z"/>
+                    <ellipse class="section-lamp-rim" cx="24" cy="16" rx="9" ry="1.6"/>
+                    <path class="section-lamp-shine" d="M20.5,6 L18.5,12"/>
+                </g>
+            </svg>
+            <span>Call for papers</span>
+        </a>
+        <a href="#important-dates">
+            <svg class="section-lamp" xmlns="http://www.w3.org/2000/svg" viewBox="-6 -5 60 60" aria-hidden="true">
+                <g id="street-lantern-drawing">
+                    <ellipse class="section-lamp-frame" cx="24" cy="43" rx="9" ry="2.4"/>
+                    <path class="section-lamp-frame" d="M22.8,22 L25.2,22 L26,42 L22,42 Z"/>
+                    <rect class="section-lamp-frame" x="20" y="21" width="8" height="2" rx="1"/>
+                    <path class="section-lamp-frame" d="M15,11 L24,4 L33,11 Z"/>
+                    <circle class="section-lamp-frame" cx="24" cy="3.5" r="1.4"/>
+                    <path class="section-lamp-shade" d="M18,11 L30,11 L27.5,21 L20.5,21 Z"/>
+                    <rect class="section-lamp-rim" x="23.5" y="11" width="1" height="10"/>
+                </g>
+            </svg>
+            <span>Information</span>
+        </a>
+        <a href="#organising-committee">
+            <svg class="section-lamp" xmlns="http://www.w3.org/2000/svg" viewBox="-6 -5 60 60" aria-hidden="true">
+                <g id="pendant-lamps-drawing">
+                    <path class="section-lamp-frame" d="M9.4,-5 h1.2 v20 h-1.2 Z M23.4,-5 h1.2 v29 h-1.2 Z M37.4,-5 h1.2 v17 h-1.2 Z"/>
+                    <path class="section-lamp-shade" d="M3,22 A7,8 0 0 1 17,22 Z M17,31 A7,8 0 0 1 31,31 Z M31,19 A7,8 0 0 1 45,19 Z"/>
+                    <ellipse class="section-lamp-rim" cx="10" cy="22" rx="7" ry="1.3"/>
+                    <ellipse class="section-lamp-rim" cx="24" cy="31" rx="7" ry="1.3"/>
+                    <ellipse class="section-lamp-rim" cx="38" cy="19" rx="7" ry="1.3"/>
+                </g>
+            </svg>
+            <span>Organisers</span>
+        </a>
+    </nav>
     <main id="workshop-content">
-        <section>
-            <h2>Placeholder heading one</h2>
-            <p>Placeholder text. This paragraph only exists to show how the light part of the page looks and scrolls. It will be replaced by the real workshop information.</p>
-            <p>Placeholder text. A second paragraph, so the spacing between paragraphs and the line length can be judged.</p>
+        <section id="about-the-workshop">
+            <h2>About the workshop</h2>
+            <p>Language models are increasingly deployed in sensitive and high-stakes settings, and questions about what they reveal, retain and refuse have become urgent. LAMPSS starts from the idea that linguistics is not a backdrop to these concerns, but can actively shed light on how to understand and address them.</p>
+            <p>The typology of a language influences how well attacks transfer and defences generalise. The surface features of a prompt can decide whether a model treats a request as safe or harmful, and the formal properties of its output can leak private information.</p>
+            <p>Most frameworks for model security, safety and privacy are English-centric. The Nordic and Baltic region is a natural setting for changing that, with closely related Scandinavian languages, morphologically rich Finnic and Baltic languages, and low-resource languages such as Sámi and Greenlandic. Safety judgements also shift across cultures: leaving a baby to sleep outside in a pram in winter is common here, yet a model may flag it as child endangerment.</p>
+            <p>LAMPSS is a full-day, on-site workshop on 25 May 2027 at NoDaLiDa 2027, the Nordic Conference on Computational Linguistics. It is open to researchers from NLP and linguistics, and anyone interested in safety, security and privacy, at all career stages. Venue, registration and travel information will follow.</p>
+            <svg id="lamp-on-a-side-table" class="lamp-scene" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 70 130" aria-hidden="true">
+                <use href="#table-lamp-drawing" transform="translate(1 -6) scale(1.4)"/>
+                <ellipse class="scene-furniture" cx="35" cy="58" rx="32" ry="4"/>
+                <rect class="scene-furniture" x="32.5" y="58" width="5" height="78"/>
+            </svg>
+            <a class="continue-arrow" href="#preliminary-programme" aria-label="Continue to the preliminary programme"></a>
         </section>
-        <section>
-            <h2>Placeholder heading two</h2>
-            <p>Placeholder text. Another section, so the spacing between sections and the page length while scrolling can be judged.</p>
+        <section id="preliminary-programme">
+            <h2>Preliminary programme</h2>
+            <p>The programme is subject to change, and more will be announced.</p>
+            <dl>
+                <dt>Keynote</dt>
+                <dd>The morning opens with an invited keynote. The speaker will be announced.</dd>
+                <dt>Presentations</dt>
+                <dd>Talks on selected submissions follow the keynote.</dd>
+                <dt>Poster session</dt>
+                <dd>The talks lead straight into the poster session, with room to discuss the work across NLP, linguistics and security.</dd>
+                <dt>Hackathon</dt>
+                <dd>After lunch, a hands-on hackathon closes the day, to start collaborations and new research directions where linguistics meets the privacy, security and safety of language models.</dd>
+            </dl>
+            <svg id="lamp-on-a-desk" class="lamp-scene" xmlns="http://www.w3.org/2000/svg" viewBox="-10 0 146 115" aria-hidden="true">
+                <use href="#desk-lamp-drawing" transform="translate(30 -0.5) scale(1.4)"/>
+                <rect class="scene-paper" x="96" y="58.5" width="30" height="3.5"/>
+                <rect class="scene-paper" x="98" y="55" width="30" height="3.5"/>
+                <rect class="scene-furniture" x="-40" y="62" width="174" height="5" rx="2"/>
+                <rect class="scene-furniture" x="124" y="67" width="4" height="48"/>
+            </svg>
+            <a class="continue-arrow" href="#call-for-papers" aria-label="Continue to the call for papers"></a>
         </section>
-        <section>
-            <h2>Placeholder heading three</h2>
-            <p>Placeholder text. A last section with a <a href="#workshop-header">placeholder link</a>, to show the link colour.</p>
+        <section id="call-for-papers">
+            <h2>Call for papers</h2>
+            <p>Call to be announced, but for inspiration we welcome work covering:</p>
+            <ul id="topics-word-cloud">
+                <li>jailbreaking</li>
+                <li>formal semantics</li>
+                <li>membership inference</li>
+                <li>LLMs</li>
+                <li>red teaming</li>
+                <li>discourse analysis</li>
+                <li>unlearning</li>
+                <li>prompt injection</li>
+                <li>knowledge graphs</li>
+                <li>benchmarks</li>
+                <li>memorisation</li>
+                <li>speech act theory</li>
+                <li>fairness</li>
+                <li>adversarial attacks</li>
+                <li>universal dependencies</li>
+                <li>alignment</li>
+                <li>data leakage</li>
+                <li>multilingual models</li>
+                <li>ontologies</li>
+                <li>threat modelling</li>
+                <li>hallucinations</li>
+                <li>syntactic parsing</li>
+                <li>defences</li>
+                <li>backdoor attacks</li>
+                <li>natural language inference</li>
+                <li>verification</li>
+                <li>embedding inversion</li>
+                <li>lexical resources</li>
+                <li>finetuning</li>
+                <li>hate speech</li>
+                <li>foundation models</li>
+                <li>fuzz testing</li>
+                <li>bias mitigation</li>
+                <li>counterfactuals</li>
+                <li>model poisoning</li>
+                <li>sentiment analysis</li>
+                <li>penetration testing</li>
+                <li>fuzzy logic</li>
+                <li>reconstruction attacks</li>
+                <li>generated text detection</li>
+            </ul>
+            <svg id="floor-lamp-by-a-paper-stack" class="lamp-scene" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 90 136" aria-hidden="true">
+                <ellipse class="scene-floor" cx="45" cy="128" rx="45" ry="7"/>
+                <use href="#floor-lamp-drawing" transform="translate(-36 10) scale(2.6)"/>
+                <rect class="scene-paper" x="52" y="124.6" width="30" height="3.4"/>
+                <rect class="scene-paper" x="54" y="121.2" width="30" height="3.4"/>
+                <rect class="scene-paper" x="51" y="117.8" width="30" height="3.4"/>
+                <rect class="scene-paper" x="53" y="114.4" width="30" height="3.4"/>
+                <rect class="scene-paper" x="52" y="111" width="30" height="3.4"/>
+                <rect class="scene-paper" x="55" y="107.6" width="30" height="3.4"/>
+                <rect class="scene-paper" x="52" y="104.2" width="30" height="3.4"/>
+                <rect class="scene-paper" x="53" y="100.8" width="30" height="3.4"/>
+                <rect class="scene-paper" x="51" y="97.4" width="30" height="3.4"/>
+                <rect class="scene-paper" x="54" y="94" width="30" height="3.4"/>
+                <rect class="scene-paper" x="50" y="88" width="30" height="3.4" transform="rotate(-9 65 90)"/>
+            </svg>
+            <a class="continue-arrow" href="#important-dates" aria-label="Continue to the important dates"></a>
+        </section>
+        <section id="important-dates">
+            <h2>Important dates</h2>
+            <dl>
+                <dt>Submission deadline</dt>
+                <dd>To be announced.</dd>
+                <dt>Notification of acceptance</dt>
+                <dd>To be announced.</dd>
+                <dt>Workshop</dt>
+                <dd>25 May 2027, on site at NoDaLiDa 2027.</dd>
+            </dl>
+            <svg id="road-past-the-lantern" class="lamp-scene" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 100" preserveAspectRatio="none" aria-hidden="true">
+                <path class="scene-road-surface" d="M-20,14 C60,10 90,44 170,40 C250,36 270,22 330,40 C380,55 410,92 480,96"/>
+                <path class="scene-road-marking" d="M-20,14 C60,10 90,44 170,40 C250,36 270,22 330,40 C380,55 410,92 480,96"/>
+            </svg>
+            <svg id="lantern-beside-the-road" class="lamp-scene" xmlns="http://www.w3.org/2000/svg" viewBox="13 0 22 47" aria-hidden="true"><use href="#street-lantern-drawing"/></svg>
+            <a class="continue-arrow" href="#organising-committee" aria-label="Continue to the organising committee"></a>
+        </section>
+        <section id="organising-committee">
+            <h2>Organising committee</h2>
+            <svg id="lamps-over-the-committee" xmlns="http://www.w3.org/2000/svg" viewBox="0 -5 120 42" aria-hidden="true">
+                <path class="section-lamp-frame" d="M17.4,-5 h1.2 v12 h-1.2 Z M59.4,-5 h1.2 v19 h-1.2 Z M101.4,-5 h1.2 v8 h-1.2 Z"/>
+                <path class="section-lamp-shade" d="M7,18 A11,12 0 0 1 29,18 Z M49,25 A11,12 0 0 1 71,25 Z M91,14 A11,12 0 0 1 113,14 Z"/>
+                <ellipse class="section-lamp-rim" cx="18" cy="18" rx="11" ry="2"/>
+                <ellipse class="section-lamp-rim" cx="60" cy="25" rx="11" ry="2"/>
+                <ellipse class="section-lamp-rim" cx="102" cy="14" rx="11" ry="2"/>
+            </svg>
+            <ul>
+                <li>
+                    <span aria-hidden="true">DL</span>
+                    <h3>Dorielle Lonke</h3>
+                    <p>PhD student, Aalborg University</p>
+                    <p>Works on linguistically grounded evaluation of language models; co-author of the AnthroSet dataset.</p>
+                </li>
+                <li>
+                    <span aria-hidden="true">JB</span>
+                    <h3>Josephine Bakka</h3>
+                    <p>PhD student, Aalborg University</p>
+                    <p>Works on the AI:SECURITY project, combining AI and cybersecurity.</p>
+                </li>
+                <li>
+                    <span aria-hidden="true">XL</span>
+                    <h3>Xiaoyu Luo</h3>
+                    <p>PhD student, Aalborg University</p>
+                    <p>Researches memorisation, AI security and privacy, and multilingual language models.</p>
+                </li>
+                <li>
+                    <span aria-hidden="true">JB</span>
+                    <h3>Johannes Bjerva</h3>
+                    <p>Professor, Aalborg University</p>
+                    <p>Leads the AAU-NLP group; works on multilingual NLP and the security and reliability of language models.</p>
+                </li>
+                <li>
+                    <span aria-hidden="true">BM</span>
+                    <h3>Beáta Megyesi</h3>
+                    <p>Professor, Stockholm University</p>
+                    <p>Computational linguist and PI of the DECRYPT project on historical manuscripts.</p>
+                </li>
+                <li>
+                    <span aria-hidden="true">AR</span>
+                    <h3>Anna Rogers</h3>
+                    <p>Associate Professor, IT University of Copenhagen</p>
+                    <p>Works on the analysis and evaluation of large language models; co-editor-in-chief of ACL Rolling Review.</p>
+                </li>
+                <li>
+                    <span aria-hidden="true">DH</span>
+                    <h3>Daniel Hershcovich</h3>
+                    <p>Tenure-Track Assistant Professor, University of Copenhagen</p>
+                    <p>Works on cross-cultural and cross-lingual adaptation of language models.</p>
+                </li>
+                <li>
+                    <span aria-hidden="true">QX</span>
+                    <h3>Qiongkai Xu</h3>
+                    <p>Lecturer, Macquarie University</p>
+                    <p>Works on NLP, privacy and security.</p>
+                </li>
+            </ul>
         </section>
     </main>
 </body>
