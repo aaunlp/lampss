@@ -3,7 +3,7 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
     <meta name="referrer" content="strict-origin-when-cross-origin">
     <title>LAMPSS</title>
     <meta name="description" content="LAMPSS is a workshop held at NoDaLiDa, the Nordic Conference on Computational Linguistics. Details will be announced here.">
@@ -14,17 +14,53 @@
     <meta property="og:description" content="LAMPSS is a workshop held at NoDaLiDa, the Nordic Conference on Computational Linguistics.">
     <meta property="og:url" content="https://aaunlp.github.io/lampss/">
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/lamp-intro-animation.css">
+    <script src="js/lamp-string-rope.js" defer></script>
 </head>
 <body>
-    <header>
-        <h1>LAMPSS</h1>
-        <p id="tagline">A workshop at NoDaLiDa, the Nordic Conference on Computational Linguistics</p>
-    </header>
     <main>
-        <p>The workshop description, dates and call for papers will be announced here.</p>
+        <h1>
+            <span id="lamp-traveller">
+                <svg id="workshop-lamp" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 132 142" width="132" height="142" aria-hidden="true">
+                    <defs>
+                        <radialGradient id="light-pool-fade">
+                            <stop offset="0" stop-color="#F1DFA8" stop-opacity="0.55"/>
+                            <stop offset="1" stop-color="#F1DFA8" stop-opacity="0"/>
+                        </radialGradient>
+                        <linearGradient id="light-cone-fade" x1="0" y1="0" x2="0" y2="1">
+                            <stop offset="0" stop-color="#F1DFA8" stop-opacity="0.4"/>
+                            <stop offset="1" stop-color="#F1DFA8" stop-opacity="0"/>
+                        </linearGradient>
+                    </defs>
+                    <g id="lamp-drawing" transform="translate(-34 -44)">
+                        <g transform="translate(100 180)">
+                            <ellipse id="lamp-light-pool" cx="0" cy="0" rx="95" ry="13" fill="url(#light-pool-fade)"/>
+                        </g>
+                        <ellipse cx="100" cy="174" rx="34" ry="9" fill="#D6CAB5"/>
+                        <ellipse cx="100" cy="170" rx="34" ry="8" fill="#EFE6D6"/>
+                        <path d="M92,88 L108,88 L114,170 L86,170 Z" fill="#EFE6D6"/>
+                        <path d="M103,88 L108,88 L114,170 L104,170 Z" fill="#D6CAB5"/>
+                        <path id="lamp-string-cord" d="M131,104 L131,150" fill="none" stroke="#5F7A61" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        <circle id="lamp-string-bead" cx="131" cy="154" r="4.5" fill="#D4A24C"/>
+                        <g transform="translate(100 90)">
+                            <g id="lamp-shade">
+                                <g id="lamp-shade-drawing" transform="translate(-100 -90)">
+                                    <g transform="translate(100 113)">
+                                        <path id="lamp-light-cone" d="M-50,0 L50,0 L90,75 L-90,75 Z" fill="url(#light-cone-fade)"/>
+                                    </g>
+                                    <path d="M40,110 A60,58 0 0 1 160,110 Q100,124 40,110 Z" fill="#8FA68E"/>
+                                    <path d="M118,55 A60,58 0 0 1 160,110 Q135,117 112,118 Q135,90 118,55 Z" fill="#6F8A6E"/>
+                                    <ellipse id="lamp-glow" cx="100" cy="112" rx="52" ry="5" fill="#F1DFA8"/>
+                                    <ellipse cx="72" cy="78" rx="7" ry="14" transform="rotate(30 72 78)" fill="#B4C6B3"/>
+                                </g>
+                            </g>
+                        </g>
+                    </g>
+                </svg>
+            </span>
+            <span id="workshop-name">LAMPSS</span>
+        </h1>
+        <p id="workshop-full-name">Linguistic Approaches to Language Model Privacy, Safety, and Security</p>
     </main>
-    <footer>
-        <p>Organised by the NLP group at Aalborg University.</p>
-    </footer>
 </body>
 </html>
