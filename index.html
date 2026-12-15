@@ -194,6 +194,16 @@
                 <ellipse class="section-lamp-rim" cx="24" cy="16" rx="9" ry="1.6"/>
                 <path class="section-lamp-shine" d="M20.5,6 L18.5,12"/>
             </g>
+            <clipPath id="right-half-of-an-avatar">
+                <rect x="60" y="0" width="80" height="140"/>
+            </clipPath>
+            <filter id="lighter-tone" color-interpolation-filters="sRGB">
+                <feComponentTransfer>
+                    <feFuncR type="linear" slope="0.62" intercept="0.38"/>
+                    <feFuncG type="linear" slope="0.62" intercept="0.38"/>
+                    <feFuncB type="linear" slope="0.62" intercept="0.38"/>
+                </feComponentTransfer>
+            </filter>
         </defs>
     </svg>
     <main id="workshop-content">
@@ -314,49 +324,151 @@
             </svg>
             <ul>
                 <li>
-                    <span aria-hidden="true">DL</span>
+                    <svg class="organiser-avatar" xmlns="http://www.w3.org/2000/svg" viewBox="16 20 88 100" aria-hidden="true">
+                        <g id="dorielle-figure">
+                            <path d="M38,56 C35,30 48,23 60,23 C72,23 85,30 82,56 L89,124 L31,124 Z" fill="#3a2a22"/>
+                            <path d="M18,126 C18,98 38,90 60,90 C82,90 102,98 102,126 Z" fill="#ddd2bd"/>
+                            <path d="M53,74 h14 v16 C67,96 53,96 53,90 Z" fill="#cf9f55"/>
+                            <path d="M24,112 l16,-12 l6,6 l-14,14 Z M78,98 l14,8 l-4,10 l-14,-10 Z M36,124 l14,-10 l6,8 Z M70,116 l10,8 l-12,2 Z" fill="#20272b"/>
+                            <path d="M50,90 L60,101 L70,90 L74,96 L64,106 L60,101 L56,106 L46,96 Z" fill="#ece3d2"/>
+                            <path d="M42,56 C42,38 78,38 78,56 L78,62 C78,75 69,83 60,83 C51,83 42,75 42,62 Z" fill="#e8c48f"/>
+                            <path d="M42,56 C41,40 50,33 60,33 C70,33 79,40 78,56 C75,45 68,39 60,38 C52,39 45,45 42,56 Z" fill="#3a2a22"/>
+                        </g>
+                        <use href="#dorielle-figure" clip-path="url(#right-half-of-an-avatar)" filter="url(#lighter-tone)"/>
+                    </svg>
                     <h3>Dorielle Lonke</h3>
                     <p>PhD student, Aalborg University</p>
                     <p>Works on linguistically grounded evaluation of language models; co-author of the AnthroSet dataset.</p>
                 </li>
                 <li>
-                    <span aria-hidden="true">JB</span>
+                    <svg class="organiser-avatar" xmlns="http://www.w3.org/2000/svg" viewBox="16 20 88 100" aria-hidden="true">
+                        <g id="josephine-figure">
+                            <path d="M38,56 C35,30 48,23 60,23 C72,23 85,30 82,56 L89,124 L31,124 Z" fill="#d8b060"/>
+                            <path d="M18,126 C18,98 38,90 60,90 C82,90 102,98 102,126 Z" fill="#16191b"/>
+                            <path d="M53,74 h14 v16 C67,96 53,96 53,90 Z" fill="#cf9f55"/>
+                            <path d="M47,90 Q60,104 73,90 Z" fill="#e8c48f"/>
+                            <path d="M42,56 C42,38 78,38 78,56 L78,62 C78,75 69,83 60,83 C51,83 42,75 42,62 Z" fill="#e8c48f"/>
+                            <path d="M42,56 C41,40 50,33 60,33 C70,33 79,40 78,56 C75,45 68,39 60,38 C52,39 45,45 42,56 Z" fill="#d8b060"/>
+                        </g>
+                        <use href="#josephine-figure" clip-path="url(#right-half-of-an-avatar)" filter="url(#lighter-tone)"/>
+                    </svg>
                     <h3>Josephine Bakka</h3>
                     <p>PhD student, Aalborg University</p>
                     <p>Works on the AI:SECURITY project, combining AI and cybersecurity.</p>
                 </li>
                 <li>
-                    <span aria-hidden="true">XL</span>
+                    <svg class="organiser-avatar" xmlns="http://www.w3.org/2000/svg" viewBox="16 20 88 100" aria-hidden="true">
+                        <g id="xiaoyu-figure">
+                            <path d="M38,56 C35,30 48,23 60,23 C72,23 85,30 82,56 L86,103 C82,107 78,107 75,103 L45,103 C42,107 38,107 34,103 Z" fill="#15171a"/>
+                            <path d="M18,126 C18,98 38,90 60,90 C82,90 102,98 102,126 Z" fill="#22292e"/>
+                            <path d="M53,74 h14 v16 C67,96 53,96 53,90 Z" fill="#cf9f55"/>
+                            <path d="M60,96 v30" stroke="#5c676c" stroke-width="1.6"/>
+                            <path d="M48,90 L60,97 L72,90 L75,97 L60,104 L45,97 Z" fill="#30393f"/>
+                            <path d="M37,70 C35,84 34,94 34,103 C38,107 42,107 45,103 C43,94 42,86 41,76 Z M83,70 C85,84 86,94 86,103 C82,107 78,107 75,103 C77,94 78,86 79,76 Z" fill="#15171a"/>
+                            <path d="M42,56 C42,38 78,38 78,56 L78,62 C78,75 69,83 60,83 C51,83 42,75 42,62 Z" fill="#e8c48f"/>
+                            <path d="M42,57 C41,40 50,32 60,31 C70,32 79,40 78,57 C76,46 68,40 60,37 C52,40 44,46 42,57 Z" fill="#15171a"/>
+                            <path d="M43.5,50 C45,39 52,34.2 60,34.2 C68,34.2 75,39 76.5,50" fill="none" stroke="#3d454b" stroke-width="2" stroke-linecap="round"/>
+                        </g>
+                        <use href="#xiaoyu-figure" clip-path="url(#right-half-of-an-avatar)" filter="url(#lighter-tone)"/>
+                    </svg>
                     <h3>Xiaoyu Luo</h3>
                     <p>PhD student, Aalborg University</p>
                     <p>Researches memorisation, AI security and privacy, and multilingual language models.</p>
                 </li>
                 <li>
-                    <span aria-hidden="true">JB</span>
+                    <svg class="organiser-avatar" xmlns="http://www.w3.org/2000/svg" viewBox="16 20 88 100" aria-hidden="true">
+                        <g id="johannes-figure">
+                            <path d="M41,57 C38,36 48,26 62,26 C76,26 82,38 79,57 L60,50 Z" fill="#c79b52"/>
+                            <path d="M18,126 C18,98 38,90 60,90 C82,90 102,98 102,126 Z" fill="#8d9499"/>
+                            <path d="M53,74 h14 v16 C67,96 53,96 53,90 Z" fill="#cf9f55"/>
+                            <path d="M46,91 L60,118 L74,91 Z" fill="#2f3e5c"/>
+                            <path d="M50,90 L60,101 L70,90 L74,96 L64,106 L60,101 L56,106 L46,96 Z" fill="#3a4b6d"/>
+                            <path d="M46,91 L39,97 L55,124 L60,118 Z M74,91 L81,97 L65,124 L60,118 Z" fill="#7b8287"/>
+                            <ellipse cx="41.5" cy="61" rx="3.2" ry="4.6" fill="#e8c48f"/>
+                            <ellipse cx="78.5" cy="61" rx="3.2" ry="4.6" fill="#e8c48f"/>
+                            <path d="M42,56 C42,38 78,38 78,56 L78,62 C78,75 69,83 60,83 C51,83 42,75 42,62 Z" fill="#e8c48f"/>
+                            <path d="M41,57 C38,36 48,26 62,26 C76,26 82,38 79,57 C78,53 77,50 74,49 C73,46 71,44 68,43 C62,46 54,46 50,43 C48,44 47,47 46,50 C44,51 42,54 41,57 Z" fill="#c79b52"/>
+                        </g>
+                        <use href="#johannes-figure" clip-path="url(#right-half-of-an-avatar)" filter="url(#lighter-tone)"/>
+                    </svg>
                     <h3>Johannes Bjerva</h3>
                     <p>Professor, Aalborg University</p>
                     <p>Leads the AAU-NLP group; works on multilingual NLP and the security and reliability of language models.</p>
                 </li>
                 <li>
-                    <span aria-hidden="true">BM</span>
+                    <svg class="organiser-avatar" xmlns="http://www.w3.org/2000/svg" viewBox="16 20 88 100" aria-hidden="true">
+                        <g id="beata-figure">
+                            <path d="M38,56 C35,30 48,23 60,23 C72,23 85,30 82,56 L85,91 L35,91 Z" fill="#cdb98c"/>
+                            <path d="M18,126 C18,98 38,90 60,90 C82,90 102,98 102,126 Z" fill="#16191b"/>
+                            <path d="M53,74 h14 v16 C67,96 53,96 53,90 Z" fill="#cf9f55"/>
+                            <path d="M49,90 L60,108 L71,90 Z" fill="#e8c48f"/>
+                            <path d="M51,92 Q60,104 69,92" fill="none" stroke="#d4a24c" stroke-width="1.1"/>
+                            <path d="M42,56 C42,38 78,38 78,56 L78,62 C78,75 69,83 60,83 C51,83 42,75 42,62 Z" fill="#e8c48f"/>
+                            <path d="M42,58 C40,40 50,31 62,31 C72,32 80,40 78,58 C76,47 70,41 64,38 C58,44 48,47 42,58 Z" fill="#cdb98c"/>
+                        </g>
+                        <use href="#beata-figure" clip-path="url(#right-half-of-an-avatar)" filter="url(#lighter-tone)"/>
+                    </svg>
                     <h3>Beáta Megyesi</h3>
                     <p>Professor, Stockholm University</p>
                     <p>Computational linguist and PI of the DECRYPT project on historical manuscripts.</p>
                 </li>
                 <li>
-                    <span aria-hidden="true">AR</span>
+                    <svg class="organiser-avatar" xmlns="http://www.w3.org/2000/svg" viewBox="16 20 88 100" aria-hidden="true">
+                        <g id="anna-figure">
+                            <path d="M38,56 C35,30 48,23 60,23 C72,23 85,30 82,56 L89,124 L31,124 Z" fill="#4a3226"/>
+                            <path d="M18,126 C18,98 38,90 60,90 C82,90 102,98 102,126 Z" fill="#d4a24c"/>
+                            <path d="M53,74 h14 v16 C67,96 53,96 53,90 Z" fill="#cf9f55"/>
+                            <path d="M52,90 L60,102 L68,90 Z" fill="#e8c48f"/>
+                            <path d="M50,90 L60,101 L70,90 L74,96 L64,106 L60,101 L56,106 L46,96 Z" fill="#e6bf78"/>
+                            <path d="M60,104 v22" stroke="#b98a3a" stroke-width="1.2"/>
+                            <path d="M42,56 C42,38 78,38 78,56 L78,62 C78,75 69,83 60,83 C51,83 42,75 42,62 Z" fill="#e8c48f"/>
+                            <path d="M42,56 C41,40 50,33 60,33 C70,33 79,40 78,56 C75,45 68,39 60,38 C52,39 45,45 42,56 Z" fill="#4a3226"/>
+                        </g>
+                        <use href="#anna-figure" clip-path="url(#right-half-of-an-avatar)" filter="url(#lighter-tone)"/>
+                    </svg>
                     <h3>Anna Rogers</h3>
                     <p>Associate Professor, IT University of Copenhagen</p>
                     <p>Works on the analysis and evaluation of large language models; co-editor-in-chief of ACL Rolling Review.</p>
                 </li>
                 <li>
-                    <span aria-hidden="true">DH</span>
+                    <svg class="organiser-avatar" xmlns="http://www.w3.org/2000/svg" viewBox="16 20 88 100" aria-hidden="true">
+                        <g id="daniel-figure">
+                            <path d="M41,57 C38,36 48,25 62,25 C76,25 82,38 79,57 L60,50 Z" fill="#3b2a20"/>
+                            <path d="M18,126 C18,98 38,90 60,90 C82,90 102,98 102,126 Z" fill="#a9bfd8"/>
+                            <path d="M53,74 h14 v16 C67,96 53,96 53,90 Z" fill="#cf9f55"/>
+                            <path d="M28,100 v26 M38,95 v31 M48,104 v22 M72,104 v22 M82,95 v31 M92,100 v26 M22,112 h76" stroke="#cfdcec" stroke-width="1.2" fill="none"/>
+                            <path d="M50,90 L60,101 L70,90 L74,96 L64,106 L60,101 L56,106 L46,96 Z" fill="#c2d3e6"/>
+                            <ellipse cx="41.5" cy="61" rx="3.2" ry="4.6" fill="#e8c48f"/>
+                            <ellipse cx="78.5" cy="61" rx="3.2" ry="4.6" fill="#e8c48f"/>
+                            <path d="M42,56 C42,38 78,38 78,56 L78,62 C78,75 69,83 60,83 C51,83 42,75 42,62 Z" fill="#e8c48f"/>
+                            <path d="M41,57 C38,36 48,25 62,25 C76,25 82,38 79,57 C78,53 77,50 74,49 C73,46 71,44 68,43 C62,46 54,46 50,43 C48,44 47,47 46,50 C44,51 42,54 41,57 Z" fill="#3b2a20"/>
+                        </g>
+                        <use href="#daniel-figure" clip-path="url(#right-half-of-an-avatar)" filter="url(#lighter-tone)"/>
+                    </svg>
                     <h3>Daniel Hershcovich</h3>
                     <p>Tenure-Track Assistant Professor, University of Copenhagen</p>
                     <p>Works on cross-cultural and cross-lingual adaptation of language models.</p>
                 </li>
                 <li>
-                    <span aria-hidden="true">QX</span>
+                    <svg class="organiser-avatar" xmlns="http://www.w3.org/2000/svg" viewBox="16 20 88 100" aria-hidden="true">
+                        <g id="qiongkai-figure">
+                            <path d="M40,59 C36,34 48,24 62,24 C77,24 84,38 80,59 L60,50 Z" fill="#15171a"/>
+                            <path d="M18,126 C18,98 38,90 60,90 C82,90 102,98 102,126 Z" fill="#2a3238"/>
+                            <path d="M53,74 h14 v16 C67,96 53,96 53,90 Z" fill="#cf9f55"/>
+                            <path d="M36,94 C44,84 76,84 84,94 L74,106 L60,97 L46,106 Z" fill="#dfe3e6"/>
+                            <path d="M60,98 v28" stroke="#dfe3e6" stroke-width="1.4"/>
+                            <ellipse cx="41.5" cy="61" rx="3.2" ry="4.6" fill="#e8c48f"/>
+                            <ellipse cx="78.5" cy="61" rx="3.2" ry="4.6" fill="#e8c48f"/>
+                            <path d="M42,56 C42,38 78,38 78,56 L78,62 C78,75 69,83 60,83 C51,83 42,75 42,62 Z" fill="#e8c48f"/>
+                            <path d="M40,59 C36,34 48,24 62,24 C77,24 84,38 80,59 C79,54 77,51 74,50 C74,48 73,47 72,46 C68,50 58,52 50,49 C49,49 48,48.5 47,48 C46.5,49 46,49.5 46,50 C43,51 41,55 40,59 Z" fill="#15171a"/>
+                            <g fill="#f6f2ea" stroke="#1a1a1a" stroke-width="2">
+                                <rect x="44.5" y="54" width="13" height="8.6" rx="2"/>
+                                <rect x="62.5" y="54" width="13" height="8.6" rx="2"/>
+                                <path d="M57.5,57.5 h5" fill="none"/>
+                            </g>
+                        </g>
+                        <use href="#qiongkai-figure" clip-path="url(#right-half-of-an-avatar)" filter="url(#lighter-tone)"/>
+                    </svg>
                     <h3>Qiongkai Xu</h3>
                     <p>Lecturer, Macquarie University</p>
                     <p>Works on NLP, privacy and security.</p>
