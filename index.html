@@ -119,6 +119,7 @@
     <script src="js/lamp-string-rope.js" defer></script>
     <script src="js/header-shrinks-while-scrolling.js" defer></script>
     <script src="js/links-scroll-gently.js" defer></script>
+    <script src="js/word-cloud-packs-words-on-phones.js" defer></script>
 </head>
 <body>
     <header id="workshop-header">
@@ -211,8 +212,8 @@
         <section id="about-the-workshop">
             <h2>About the workshop</h2>
             <p>Language models are increasingly deployed in sensitive and high-stakes settings, and questions about what they reveal, retain and refuse have become urgent. LAMPSS starts from the idea that linguistics is not a backdrop to these concerns, but can actively shed light on how to understand and address them.</p>
-            <p>The typology of a language influences how well attacks transfer and defences generalise. The surface features of a prompt can decide whether a model treats a request as safe or harmful, and the formal properties of its output can leak private information.</p>
-            <p>Most frameworks for model security, safety and privacy are English-centric. The Nordic and Baltic region is a natural setting for changing that, with closely related Scandinavian languages, morphologically rich Finnic and Baltic languages, and low-resource languages such as Sámi and Greenlandic. Safety judgements also shift across cultures: leaving a baby to sleep outside in a pram in winter is common here, yet a model may flag it as child endangerment.</p>
+            <p class="detail-for-larger-screens">The typology of a language influences how well attacks transfer and defences generalise. The surface features of a prompt can decide whether a model treats a request as safe or harmful, and the formal properties of its output can leak private information.</p>
+            <p class="detail-for-larger-screens">Most frameworks for model security, safety and privacy are English-centric. The Nordic and Baltic region is a natural setting for changing that, with closely related Scandinavian languages, morphologically rich Finnic and Baltic languages, and low-resource languages such as Sámi and Greenlandic. Safety judgements also shift across cultures: leaving a baby to sleep outside in a pram in winter is common here, yet a model may flag it as child endangerment.</p>
             <p>LAMPSS is a full-day, on-site workshop on 25 May 2027 at NoDaLiDa 2027, the Nordic Conference on Computational Linguistics. It is open to researchers from NLP and linguistics, and anyone interested in safety, security and privacy, at all career stages. Venue, registration and travel information will follow.</p>
             <svg id="lamp-on-a-side-table" class="lamp-scene" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 70 130" aria-hidden="true">
                 <use href="#table-lamp-drawing" transform="translate(1 -6) scale(1.4)"/>
@@ -225,13 +226,15 @@
             <h2>Preliminary programme</h2>
             <p>The programme is subject to change, and more will be announced.</p>
             <dl>
-                <dt>Keynote</dt>
+                <dt><span class="timeline-note">Morning</span>Keynote</dt>
                 <dd>The morning opens with an invited keynote. The speaker will be announced.</dd>
                 <dt>Presentations</dt>
                 <dd>Talks on selected submissions follow the keynote.</dd>
                 <dt>Poster session</dt>
                 <dd>The talks lead straight into the poster session, with room to discuss the work across NLP, linguistics and security.</dd>
-                <dt>Hackathon</dt>
+                <dt class="timeline-note">Lunch</dt>
+                <dd>A break between the poster session and the hackathon.</dd>
+                <dt><span class="timeline-note">Afternoon</span>Hackathon</dt>
                 <dd>After lunch, a hands-on hackathon closes the day, to start collaborations and new research directions where linguistics meets the privacy, security and safety of language models.</dd>
             </dl>
             <svg id="lamp-on-a-desk" class="lamp-scene" xmlns="http://www.w3.org/2000/svg" viewBox="-10 0 146 115" aria-hidden="true">
@@ -255,13 +258,13 @@
                 <li>discourse analysis</li>
                 <li>unlearning</li>
                 <li>prompt injection</li>
-                <li>knowledge graphs</li>
+                <li class="left-out-on-phones">knowledge graphs</li>
                 <li>benchmarks</li>
                 <li>memorisation</li>
-                <li>speech act theory</li>
+                <li class="left-out-on-phones">speech act theory</li>
                 <li>fairness</li>
                 <li>adversarial attacks</li>
-                <li>universal dependencies</li>
+                <li class="left-out-on-phones">universal dependencies</li>
                 <li>alignment</li>
                 <li>data leakage</li>
                 <li>multilingual models</li>
@@ -273,19 +276,19 @@
                 <li>backdoor attacks</li>
                 <li>natural language inference</li>
                 <li>verification</li>
-                <li>embedding inversion</li>
+                <li class="left-out-on-phones">embedding inversion</li>
                 <li>lexical resources</li>
-                <li>finetuning</li>
+                <li class="left-out-on-phones">finetuning</li>
                 <li>hate speech</li>
-                <li>foundation models</li>
-                <li>fuzz testing</li>
-                <li>bias mitigation</li>
+                <li class="left-out-on-phones">foundation models</li>
+                <li class="left-out-on-phones">fuzz testing</li>
+                <li class="left-out-on-phones">bias mitigation</li>
                 <li>counterfactuals</li>
-                <li>model poisoning</li>
-                <li>sentiment analysis</li>
+                <li class="left-out-on-phones">model poisoning</li>
+                <li class="left-out-on-phones">sentiment analysis</li>
                 <li>penetration testing</li>
-                <li>fuzzy logic</li>
-                <li>reconstruction attacks</li>
+                <li class="left-out-on-phones">fuzzy logic</li>
+                <li class="left-out-on-phones">reconstruction attacks</li>
                 <li>generated text detection</li>
             </ul>
             <h3>Important dates</h3>
@@ -338,7 +341,7 @@
                         <use href="#dorielle-figure" clip-path="url(#right-half-of-an-avatar)" filter="url(#lighter-tone)"/>
                     </svg>
                     <h3>Dorielle Lonke</h3>
-                    <p>PhD student, Aalborg University</p>
+                    <p><span class="organiser-role">PhD student, </span>Aalborg University</p>
                     <p>Works on linguistically grounded evaluation of language models; co-author of the AnthroSet dataset.</p>
                 </li>
                 <li>
@@ -354,7 +357,7 @@
                         <use href="#josephine-figure" clip-path="url(#right-half-of-an-avatar)" filter="url(#lighter-tone)"/>
                     </svg>
                     <h3>Josephine Bakka</h3>
-                    <p>PhD student, Aalborg University</p>
+                    <p><span class="organiser-role">PhD student, </span>Aalborg University</p>
                     <p>Works on the AI:SECURITY project, combining AI and cybersecurity.</p>
                 </li>
                 <li>
@@ -373,7 +376,7 @@
                         <use href="#xiaoyu-figure" clip-path="url(#right-half-of-an-avatar)" filter="url(#lighter-tone)"/>
                     </svg>
                     <h3>Xiaoyu Luo</h3>
-                    <p>PhD student, Aalborg University</p>
+                    <p><span class="organiser-role">PhD student, </span>Aalborg University</p>
                     <p>Researches memorisation, AI security and privacy, and multilingual language models.</p>
                 </li>
                 <li>
@@ -393,7 +396,7 @@
                         <use href="#johannes-figure" clip-path="url(#right-half-of-an-avatar)" filter="url(#lighter-tone)"/>
                     </svg>
                     <h3>Johannes Bjerva</h3>
-                    <p>Professor, Aalborg University</p>
+                    <p><span class="organiser-role">Professor, </span>Aalborg University</p>
                     <p>Leads the AAU-NLP group; works on multilingual NLP and the security and reliability of language models.</p>
                 </li>
                 <li>
@@ -410,7 +413,7 @@
                         <use href="#beata-figure" clip-path="url(#right-half-of-an-avatar)" filter="url(#lighter-tone)"/>
                     </svg>
                     <h3>Beáta Megyesi</h3>
-                    <p>Professor, Stockholm University</p>
+                    <p><span class="organiser-role">Professor, </span>Stockholm University</p>
                     <p>Computational linguist and PI of the DECRYPT project on historical manuscripts.</p>
                 </li>
                 <li>
@@ -428,7 +431,7 @@
                         <use href="#anna-figure" clip-path="url(#right-half-of-an-avatar)" filter="url(#lighter-tone)"/>
                     </svg>
                     <h3>Anna Rogers</h3>
-                    <p>Associate Professor, IT University of Copenhagen</p>
+                    <p><span class="organiser-role">Associate Professor, </span>IT University of Copenhagen</p>
                     <p>Works on the analysis and evaluation of large language models; co-editor-in-chief of ACL Rolling Review.</p>
                 </li>
                 <li>
@@ -447,7 +450,7 @@
                         <use href="#daniel-figure" clip-path="url(#right-half-of-an-avatar)" filter="url(#lighter-tone)"/>
                     </svg>
                     <h3>Daniel Hershcovich</h3>
-                    <p>Tenure-Track Assistant Professor, University of Copenhagen</p>
+                    <p><span class="organiser-role">Tenure-Track Assistant Professor, </span>University of Copenhagen</p>
                     <p>Works on cross-cultural and cross-lingual adaptation of language models.</p>
                 </li>
                 <li>
@@ -471,7 +474,7 @@
                         <use href="#qiongkai-figure" clip-path="url(#right-half-of-an-avatar)" filter="url(#lighter-tone)"/>
                     </svg>
                     <h3>Qiongkai Xu</h3>
-                    <p>Lecturer, Macquarie University</p>
+                    <p><span class="organiser-role">Lecturer, </span>Macquarie University</p>
                     <p>Works on NLP, privacy and security.</p>
                 </li>
             </ul>
