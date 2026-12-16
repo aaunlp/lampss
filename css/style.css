@@ -392,29 +392,18 @@ h2 {
 
 .lamp-scene {
     position: absolute;
-    left: calc(-1 * var(--page-side-space));
+    right: 0;
     bottom: 0;
     color: #4a6350;
     pointer-events: none;
 }
 
 #lamp-on-a-side-table {
-    left: 0;
-    width: 2.5rem;
-    height: 4.64rem;
-}
-
-@media (min-width: 89rem) {
-    #lamp-on-a-side-table {
-        left: calc(var(--page-side-space) * -0.5 - 4rem);
-        width: 8rem;
-        height: 14.86rem;
-    }
+    width: clamp(2.5rem, calc(100vw - 61.5rem), 8rem);
+    height: auto;
 }
 
 #floor-lamp-by-a-paper-stack {
-    left: auto;
-    right: 0;
     bottom: 0.6rem;
     width: 4.6rem;
     height: 6.95rem;
@@ -428,10 +417,8 @@ h2 {
     }
 }
 
-@media (min-width: 94rem) {
+@media (min-width: 78rem) {
     #floor-lamp-by-a-paper-stack {
-        left: min(calc(3.5rem - var(--page-side-space)), -9.75rem);
-        right: auto;
         bottom: 3rem;
         width: 9.5rem;
         height: 14.36rem;
@@ -439,6 +426,8 @@ h2 {
 }
 
 #lamp-on-a-desk {
+    right: calc(-1 * var(--page-side-space));
+    scale: -1 1;
     width: calc(min(12.5rem, 24vh) * 146 / 115);
     height: min(12.5rem, 24vh);
 }
