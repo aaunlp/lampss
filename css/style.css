@@ -353,6 +353,10 @@ dd {
     height: 4.5rem;
 }
 
+#call-for-papers {
+    padding-top: clamp(1rem, 2.2vh, 3rem);
+}
+
 #call-for-papers dl {
     row-gap: 0.3rem;
 }
