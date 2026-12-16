@@ -124,7 +124,7 @@ h1 {
     visibility: hidden;
 }
 
-@media (min-width: 56rem) {
+@media (min-width: 48rem) {
     html {
         --header-bar-height: 5.6rem;
     }
@@ -232,7 +232,7 @@ main {
     line-height: 1.65;
 }
 
-@media (max-width: 40rem) {
+@media (max-width: 47.99rem) {
     #workshop-introduction {
         margin-top: 2rem;
         font-size: 1.05rem;
@@ -278,7 +278,7 @@ dd {
     margin: 0 0 1.25rem;
 }
 
-@media (min-width: 40.01rem) {
+@media (min-width: 48rem) {
     dl {
         display: grid;
         grid-template-columns: max-content 1fr;
@@ -288,6 +288,58 @@ dd {
     dd {
         margin: 0;
     }
+}
+
+#preliminary-programme dl {
+    display: block;
+    margin: 0.8rem 0 0 0.45rem;
+    padding: 0.3rem 0 0.3rem 1.5rem;
+    border-left: 2px solid #8fa68e;
+}
+
+#preliminary-programme dt {
+    position: relative;
+    margin-top: clamp(0.5rem, 1.8vh, 1.3rem);
+    font-size: 1.2em;
+    line-height: 1.3;
+}
+
+#preliminary-programme dt:first-child {
+    margin-top: 0;
+}
+
+#preliminary-programme dt::before {
+    content: "";
+    position: absolute;
+    bottom: 0.3em;
+    left: calc(-1.5rem - 1px - 0.4rem);
+    box-sizing: border-box;
+    width: 0.8rem;
+    height: 0.8rem;
+    border: 2px solid #4a6350;
+    border-radius: 50%;
+    background: #4a6350;
+}
+
+#preliminary-programme dd {
+    max-width: 38rem;
+    margin: 0.15rem 0 0;
+}
+
+#preliminary-programme .timeline-note {
+    display: block;
+    font-size: 0.85rem;
+    font-weight: 300;
+    color: #6f8a70;
+}
+
+#preliminary-programme dt.timeline-note::before {
+    border-color: #6f8a70;
+    background: #efe6d6;
+}
+
+#preliminary-programme dt.timeline-note + dd {
+    display: none;
 }
 
 #topics-word-cloud {
@@ -341,7 +393,7 @@ dd {
     list-style: none;
 }
 
-@media (min-width: 56rem) {
+@media (min-width: 48rem) {
     #organising-committee ul {
         grid-template-columns: repeat(4, minmax(0, 1fr));
     }
@@ -403,7 +455,7 @@ h2 {
 }
 
 #lamp-on-a-side-table {
-    width: clamp(2.5rem, calc(100vw - 61.5rem), 8rem);
+    width: clamp(2.5rem, calc(100vw - 60rem), 8rem);
     height: auto;
 }
 
@@ -413,7 +465,7 @@ h2 {
     height: 6.95rem;
 }
 
-@media (min-width: 60rem) {
+@media (min-width: 64rem) {
     #floor-lamp-by-a-paper-stack {
         bottom: min(2.5rem, 5vh);
         width: calc(min(11.5rem, 24vh) * 90 / 136);
@@ -459,11 +511,54 @@ h2 {
     color: #4a6350;
 }
 
-@media (max-width: 40rem) {
+@media (min-width: 78rem) {
+    #lamp-on-a-desk {
+        width: 18.23rem;
+        height: 14.36rem;
+    }
+
+    #preliminary-programme dd {
+        max-width: 46rem;
+    }
+}
+
+@media (min-width: 48rem) and (max-width: 63.99rem), (min-width: 64rem) and (max-width: 77.99rem) and (orientation: portrait) {
+    main section {
+        --tablet-lamp-height: clamp(8.75rem, calc(50vh - 22rem), 16rem);
+    }
+
+    #lamp-on-a-side-table {
+        width: calc(var(--tablet-lamp-height) * 40 / 74);
+    }
+
+    #floor-lamp-by-a-paper-stack {
+        width: calc(var(--tablet-lamp-height) * 90 / 136);
+        height: var(--tablet-lamp-height);
+    }
+
+    #lamp-on-a-desk {
+        width: calc(var(--tablet-lamp-height) * 0.9 * 146 / 115);
+        height: calc(var(--tablet-lamp-height) * 0.9);
+    }
+
+    #call-for-papers {
+        padding-bottom: calc(var(--tablet-lamp-height) - 0.75rem);
+    }
+
+    #call-for-papers h3 {
+        margin-top: 1.2rem;
+    }
+
+    #topics-word-cloud {
+        line-height: 1.2;
+    }
+}
+
+@media (max-width: 47.99rem) {
     #floor-lamp-by-a-paper-stack {
         bottom: 0.3rem;
-        width: 2.9rem;
-        height: 4.38rem;
+        width: 3.64rem;
+        height: 5.5rem;
     }
 
     #lamp-on-a-desk {
@@ -478,6 +573,96 @@ h2 {
 
     #organising-committee h2 {
         padding-right: 5rem;
+    }
+
+    .detail-for-larger-screens,
+    #topics-word-cloud .left-out-on-phones,
+    #topics-word-cloud .dropped-to-fit-the-screen,
+    .organiser-role,
+    #organising-committee li p:nth-of-type(2) {
+        display: none;
+    }
+
+    #lamp-on-a-side-table {
+        width: 3rem;
+    }
+
+    #preliminary-programme dd {
+        display: none;
+    }
+
+    #preliminary-programme dt {
+        margin-top: 1.6rem;
+    }
+
+    #topics-word-cloud {
+        display: flow-root;
+        text-align: center;
+        line-height: 1.2;
+    }
+
+    #topics-word-cloud li {
+        display: inline-block;
+        margin: 0.04rem 0.28rem;
+    }
+
+    #topics-word-cloud li:nth-child(3n + 1) {
+        font-size: 0.94rem;
+    }
+
+    #topics-word-cloud li:nth-child(3n + 2) {
+        font-size: 0.81rem;
+    }
+
+    #topics-word-cloud li:nth-child(3n) {
+        font-size: 0.72rem;
+    }
+
+    #topics-word-cloud.is-packed-as-a-cloud {
+        position: relative;
+        display: block;
+    }
+
+    #topics-word-cloud.is-packed-as-a-cloud li {
+        position: absolute;
+        margin: 0;
+        line-height: 1.05;
+        white-space: nowrap;
+    }
+
+    #call-for-papers p {
+        margin-bottom: 0.6rem;
+    }
+
+    #call-for-papers h3 {
+        margin: 0.8rem 0 0.2rem;
+    }
+
+    #call-for-papers dl {
+        display: grid;
+        grid-template-columns: 8.5rem 1fr;
+        gap: 0.2rem 1rem;
+        font-size: 0.9rem;
+        line-height: 1.4;
+    }
+
+    #call-for-papers dd {
+        margin: 0;
+    }
+
+    #organising-committee ul {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 1.1rem 1rem;
+        margin-top: 1rem;
+    }
+
+    #organising-committee h3 {
+        margin-top: 0.3rem;
+    }
+
+    .organiser-avatar {
+        width: 2.2rem;
+        height: 2.5rem;
     }
 }
 
