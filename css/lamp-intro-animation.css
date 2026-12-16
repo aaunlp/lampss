@@ -63,6 +63,19 @@
     }
 }
 
+.intro-was-already-seen #lamp-traveller,
+.intro-was-already-seen #workshop-lamp,
+.intro-was-already-seen #lamp-shade,
+.intro-was-already-seen #lamp-glow,
+.intro-was-already-seen #lamp-light-pool,
+.intro-was-already-seen #lamp-light-cone,
+.intro-was-already-seen #workshop-name,
+.intro-was-already-seen #workshop-full-name,
+.intro-was-already-seen #workshop-introduction,
+.intro-was-already-seen #scroll-hint {
+    animation: none;
+}
+
 @keyframes lamp-hops-in-from-off-screen {
     0.00% { translate: max(14.29em, calc(100vw - var(--opening-side-space) + 0.5em)) 0; }
     1.59% { translate: max(14.29em, calc(100vw - var(--opening-side-space) + 0.5em)) 0; animation-timing-function: cubic-bezier(0.3, 0.15, 0.6, 0.9); }
