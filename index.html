@@ -120,6 +120,7 @@
     <script src="js/header-shrinks-while-scrolling.js" defer></script>
     <script src="js/links-scroll-gently.js" defer></script>
     <script src="js/word-cloud-packs-words-on-phones.js" defer></script>
+    <script src="js/cookie-corner-keeps-the-storage-choice.js" defer></script>
 </head>
 <body>
     <header id="workshop-header">
@@ -480,5 +481,24 @@
             </ul>
         </section>
     </main>
+    <details id="cookie-corner">
+        <summary aria-label="Cookies and storage">
+            <svg id="cookie-corner-cookie-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 3a9 9 0 1 0 9 9 4.5 4.5 0 0 1-4.5-4.5A4.5 4.5 0 0 1 12 3z"/>
+                <circle cx="8.5" cy="10.5" r="1" fill="currentColor" stroke="none"/>
+                <circle cx="13.5" cy="13" r="1" fill="currentColor" stroke="none"/>
+                <circle cx="9.5" cy="15.5" r="1" fill="currentColor" stroke="none"/>
+            </svg>
+            <svg id="cookie-corner-close-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+                <path d="M6.5 6.5l11 11M17.5 6.5l-11 11"/>
+            </svg>
+        </summary>
+        <section id="cookie-corner-panel">
+            <h2>Cookies and storage</h2>
+            <p>This site keeps one note in your browser: that you have seen the lamp intro, so it does not replay on every visit. It says nothing about you and is never sent anywhere. There is no tracking and no analytics.</p>
+            <label id="intro-memory-switch">Remember that I have seen the intro <input type="checkbox" id="intro-is-remembered" checked disabled></label>
+            <p id="intro-memory-is-off-note" hidden>The note is removed. The intro will play on each visit. Only this choice is kept, so the site can respect it.</p>
+        </section>
+    </details>
 </body>
 </html>
