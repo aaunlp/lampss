@@ -671,3 +671,134 @@ main a {
     text-decoration-color: #d4a24c;
     text-underline-offset: 0.2em;
 }
+
+#cookie-corner {
+    position: fixed;
+    z-index: 2;
+    bottom: 0.75rem;
+    left: 0.75rem;
+    font-size: 0.8rem;
+    line-height: 1.5;
+}
+
+#cookie-corner summary {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    width: 2.1rem;
+    height: 2.1rem;
+    border: 1px solid #8fa68e;
+    border-radius: 50%;
+    color: #0e1011;
+    background: #efe6d6;
+    cursor: pointer;
+    list-style: none;
+}
+
+#cookie-corner summary::-webkit-details-marker {
+    display: none;
+}
+
+.header-is-a-bar #cookie-corner summary {
+    border-color: #4a6350;
+    color: #efe6d6;
+    background: #4a6350;
+}
+
+#cookie-corner svg {
+    width: 1.25rem;
+    height: 1.25rem;
+}
+
+#cookie-corner-close-icon,
+#cookie-corner[open] #cookie-corner-cookie-icon {
+    display: none;
+}
+
+#cookie-corner[open] #cookie-corner-close-icon {
+    display: block;
+}
+
+#cookie-corner-panel {
+    position: absolute;
+    bottom: 2.7rem;
+    left: 0;
+    box-sizing: border-box;
+    width: min(17rem, calc(100vw - 1.5rem));
+    padding: 0.9rem;
+    border: 1px solid #8fa68e;
+    border-radius: 0.6rem;
+    color: #0e1011;
+    background: #fbf7ef;
+}
+
+#cookie-corner-panel h2 {
+    margin: 0 0 0.25rem;
+    font-size: 1rem;
+    font-weight: 400;
+    color: #4a6350;
+}
+
+#cookie-corner-panel p {
+    margin: 0;
+}
+
+#intro-memory-switch {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    margin-top: 0.7rem;
+    padding-top: 0.7rem;
+    border-top: 1px solid #d9cfbc;
+    cursor: pointer;
+}
+
+#intro-is-remembered {
+    flex: none;
+    width: 2.25rem;
+    height: 1.25rem;
+    margin: 0;
+    border-radius: 0.625rem;
+    background: #b9ad98 radial-gradient(circle, #fbf7ef 0 0.5rem, transparent 0.53rem) left center / 1.25rem 1.25rem no-repeat;
+    cursor: pointer;
+    appearance: none;
+}
+
+#intro-is-remembered:checked {
+    background-color: #4a6350;
+    background-position: right center;
+}
+
+#intro-is-remembered:disabled {
+    opacity: 0.5;
+    cursor: default;
+}
+
+#cookie-corner-panel #intro-memory-is-off-note {
+    margin-top: 0.4rem;
+    font-size: 0.72rem;
+    color: #5c5648;
+}
+
+@media (max-width: 47.99rem) {
+    #cookie-corner {
+        bottom: 0.3rem;
+        left: 0.3rem;
+    }
+
+    #cookie-corner summary {
+        width: 1.75rem;
+        height: 1.75rem;
+    }
+
+    #cookie-corner svg {
+        width: 1.05rem;
+        height: 1.05rem;
+    }
+
+    #cookie-corner-panel {
+        bottom: 2.2rem;
+    }
+}
